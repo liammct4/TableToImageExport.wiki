@@ -1,6 +1,6 @@
 This section explains how table data is stored with this library which will help to understand other sections.
 
-## Cells:
+## Cells
 A table is made up of cells objects, these are of the type `TableCell` and are used to store the data about that cell (such as the content within the cell). For example, the size of a cell (the size of the rendered rectangle) is dictated by the `CellSize` property and the background colour is dictated by the `BG` property.
 
 Even more importantly is the `TablePosition` property of custom type `Vector2I` (Integer Vector2), which is the position of the cell within the table, the `X` of the property represents which column the cell is in and the `Y` of the property represents what row the cell is on.
