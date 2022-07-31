@@ -1,4 +1,3 @@
-# Home
 This wiki contains a guide which will help you understand how to use this library as well as explaining certain parts of the library by themselves, to start, install the package using the steps below and move onto [Getting Started]().
 
 ## Installation
