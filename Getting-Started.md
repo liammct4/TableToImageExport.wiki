@@ -59,9 +59,9 @@ bitmap.Save(imagePath);
 
 As you can see, the table has been exported successfully with the csv data loaded, however you may have noticed that the text has been cut off in some columns due to the varying text size. Fortunately this can be fixed quite easily in the next section.
 
-## Styling:
+## Styling
 ### Prerequisites:
-Refer to the (Content)[], (Table Structure and Cells)[] and (Rows and Columns)[] page's to fully grasp the concepts in this section.
+Refer to the [Content](https://github.com/liammct4/TableToImageExport/wiki/Content), [Table Structure and Cells][https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)] and [Rows and Columns](https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)) page's to fully grasp the concepts in this section.
 
 By default, the tables generated may be inadequate for your needs and will need adjusting. This library however, allows you to customize the appearance of every part of the table.
 
@@ -162,7 +162,7 @@ generator.AddStripeRibbonsToRows(primary, secondary, 1);
 ```
 
 #### Universal Property Styling:
-**NOTE:** See the (Rows and Columns)[] page for this section.
+**NOTE:** See the [Rows and Columns](https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)) page for this section.
 
 Using the universal properties (explained on the (Rows and Columns)[] Page), you can stylize a specfic row or column. For example, to make the first column a light gray instead of white and to make the content bold, this code can be used:
 ```C#
