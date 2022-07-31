@@ -61,7 +61,7 @@ As you can see, the table has been exported successfully with the csv data loade
 
 ## Styling
 ### Prerequisites:
-Refer to the [Content](https://github.com/liammct4/TableToImageExport/wiki/Content), [Table Structure and Cells][https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)] and [Rows and Columns](https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)) page's to fully grasp the concepts in this section.
+Refer to the [Content](https://github.com/liammct4/TableToImageExport/wiki/Content), [Table Structure and Cells](https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)) and [Rows and Columns](https://github.com/liammct4/TableToImageExport/wiki/Table-Collections-(Rows-and-Columns)) page's to fully grasp the concepts in this section.
 
 By default, the tables generated may be inadequate for your needs and will need adjusting. This library however, allows you to customize the appearance of every part of the table.
 
