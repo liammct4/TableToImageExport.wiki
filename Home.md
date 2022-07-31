@@ -1,7 +1,7 @@
-This wiki contains a guide which will help you understand how to use this library as well as explaining certain parts of the library by themselves, to start, install the package using the steps below and move onto [Getting Started]().
+This wiki contains a guide which will help you understand how to use this library as well as explaining certain parts of the library by themselves, to start, install the package using the steps below and move onto [Getting Started](https://github.com/liammct4/TableToImageExport/wiki/Getting-Started).
 
 ## Installation
-You can find the install instructions below and on the [Readme](https://github.com/liammct4/ImgTableDataExporter/blob/PackageDocumentation/README.md).
+You can find the install instructions below and on the [Readme](https://github.com/liammct4/TableToImageExport/blob/master/README.md).
 
 ### Install through command line:
 1. Open a new package manager console. (Tools > NuGet Package Manager > Package Manager Console).
