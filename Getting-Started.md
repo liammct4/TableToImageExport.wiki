@@ -48,7 +48,7 @@ However, for now, since the table is ready for exporting, call the `ExportTable(
 
 ```C#
 string imagePath = Path.Combine(desktopPath, "ExampleFile.png");
-Bitmap bitmap = generator.ExportTable();
+Image bitmap = generator.ExportTableToImage();
 
 // Save to the desktop.
 bitmap.Save(imagePath);
@@ -79,7 +79,7 @@ generator.Load(filePath);
 generator.ExpandColumnsToContent(overflow: 20);
 
 string imagePath = Path.Combine(desktopPath, "ExampleFile.png");
-Bitmap bitmap = generator.ExportTable();
+Image bitmap = generator.ExportTableToImage();
 
 // Save to the desktop.
 bitmap.Save(imagePath);
@@ -111,7 +111,7 @@ generator.Load(filePath);
 generator.ExpandColumnsToContent(overflow: 20);
 
 string imagePath = Path.Combine(desktopPath, "ExampleFile.png");
-Bitmap bitmap = generator.ExportTable();
+Bitmap bitmap = generator.ExportTableToImage();
 
 // Save to the desktop.
 bitmap.Save(imagePath);
@@ -261,7 +261,7 @@ generator.ExpandColumnsToContent(overflow: 20);
 
 // Export.
 string imagePath = Path.Combine(desktopPath, "ExampleFile.png");
-Bitmap bitmap = generator.ExportTable();
+Bitmap bitmap = generator.ExportTableToImage();
 
 // Save to the desktop.
 bitmap.Save(imagePath);
